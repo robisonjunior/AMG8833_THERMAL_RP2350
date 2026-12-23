@@ -4,6 +4,7 @@ Sistema embarcado de detecção de presença humana baseado em imagem térmica i
 
 O projeto combina cálculo de temperatura de fundo dinâmica (*baseline*), contagem de pixels ativos acima de um limiar relativo e filtragem temporal com histerese, visando aplicações de automação residencial (como controle de ar-condicionado e iluminação) sem invadir a privacidade.
 
+https://pt.aliexpress.com/item/1005008737682316.html?spm=a2g0o.order_list.order_list_main.98.7a4bcaa4AgSXTP&gatewayAdapt=glo2bra
 ---
 
 ## Visão Geral e Recursos
